@@ -1,0 +1,1 @@
+{"llm_cpu_only":"在处理器上运算","llm_empty_field":"字段为空，没有可改写的内容。","llm_unsupported_language":"本机 AI 尚未可靠支持此键盘语言。","set_llm_gpu_force":"强制本机 AI 使用 GPU","set_llm_gpu_force_hint":"实验功能。本机 AI 仍处于实验阶段，在 GPU 上运行需要非常强劲的设备：在大多数手机上，系统会终止模型，纠错会改用处理器。未勾选时，本机 AI 会留在处理器上运行。"}
