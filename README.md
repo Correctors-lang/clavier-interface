@@ -1,6 +1,6 @@
 # Les textes de l'interface du clavier
 
-Les 274 libellés des écrans de réglages de **Worldwide Keyboard
+Les 275 libellés des écrans de réglages de **Worldwide Keyboard
 AI**, dans 422 locales.
 
 Ils sont ici et pas dans l'APK parce qu'ils y pèseraient ~9 Mo de XML pour
