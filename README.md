@@ -29,3 +29,25 @@ locuteur, d'autres attendent une relecture, et le fichier le dit.
 
 MIT (voir `LICENSE`). C'est notre travail : aucune de ces phrases n'est
 reprise d'un autre projet.
+
+## Les 53 traductions automatiques
+
+**Où :** [`textes/_traduction_machine.tsv`](textes/_traduction_machine.tsv) —
+tag, nom de la langue, date, nombre de libellés, note.
+
+53 locales sur 490 ont leur interface traduite **à la machine**, livrées le
+2026-12-28. Elles sont en ligne et servent : décision du 2026-12-29, on les
+laisse telles quelles.
+
+Chacune était un **moignon** — 5 libellés sur 285, le reste tombant sur
+l'anglais — sans corpus assez fourni ni langue parente assez proche pour un
+secours régional. La machine était la seule façon de leur donner une
+interface dans leur langue.
+
+Les 285 libellés sont là, donc l'interface est complète. **Aucun locuteur ne
+les a relues.** Une relecture humaine remplace `textes/<tag>.json` ET retire
+la ligne du fichier de trace — les deux, sinon la trace ment.
+
+Les 53 : ada amu atj bal bsq bug car cav cax cbs chr cni crk cso ctu ddn dje
+dyo dz emk emp esu gbo gub hch ikt iu jiv kpe kss ktu kwi mad maj mak maz men
+mic mix nv ojb oto sas ses sms srr tar tca ter thv ttq txu xav

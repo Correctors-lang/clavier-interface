@@ -1,58 +1,78 @@
-# Locales dont les textes d'interface viennent d'une TRADUCTION MACHINE.
-# Elles étaient des moignons à 5 libellés sur 285 et aucun remplissage
-# vérifiable n'existait. Une relecture humaine remplace le fichier ET
-# retire sa ligne d'ici.
-# tag	date	libellés	note
-ada	2026-12-28	285	traduction machine, à remplacer par un humain
-amu	2026-12-28	285	traduction machine, à remplacer par un humain
-atj	2026-12-28	285	traduction machine, à remplacer par un humain
-bal	2026-12-28	285	traduction machine, à remplacer par un humain
-bsq	2026-12-28	285	traduction machine, à remplacer par un humain
-bug	2026-12-28	285	traduction machine, à remplacer par un humain
-car	2026-12-28	285	traduction machine, à remplacer par un humain
-cav	2026-12-28	285	traduction machine, à remplacer par un humain
-cax	2026-12-28	285	traduction machine, à remplacer par un humain
-cbs	2026-12-28	285	traduction machine, à remplacer par un humain
-chr	2026-12-28	285	traduction machine, à remplacer par un humain
-cni	2026-12-28	285	traduction machine, à remplacer par un humain
-crk	2026-12-28	285	traduction machine, à remplacer par un humain
-cso	2026-12-28	285	traduction machine, à remplacer par un humain
-ctu	2026-12-28	285	traduction machine, à remplacer par un humain
-ddn	2026-12-28	285	traduction machine, à remplacer par un humain
-dje	2026-12-28	285	traduction machine, à remplacer par un humain
-dyo	2026-12-28	285	traduction machine, à remplacer par un humain
-dz	2026-12-28	285	traduction machine, à remplacer par un humain
-emk	2026-12-28	285	traduction machine, à remplacer par un humain
-emp	2026-12-28	285	traduction machine, à remplacer par un humain
-esu	2026-12-28	285	traduction machine, à remplacer par un humain
-gbo	2026-12-28	285	traduction machine, à remplacer par un humain
-gub	2026-12-28	285	traduction machine, à remplacer par un humain
-hch	2026-12-28	285	traduction machine, à remplacer par un humain
-ikt	2026-12-28	285	traduction machine, à remplacer par un humain
-iu	2026-12-28	285	traduction machine, à remplacer par un humain
-jiv	2026-12-28	285	traduction machine, à remplacer par un humain
-kpe	2026-12-28	285	traduction machine, à remplacer par un humain
-kss	2026-12-28	285	traduction machine, à remplacer par un humain
-ktu	2026-12-28	285	traduction machine, à remplacer par un humain
-kwi	2026-12-28	285	traduction machine, à remplacer par un humain
-mad	2026-12-28	285	traduction machine, à remplacer par un humain
-maj	2026-12-28	285	traduction machine, à remplacer par un humain
-mak	2026-12-28	285	traduction machine, à remplacer par un humain
-maz	2026-12-28	285	traduction machine, à remplacer par un humain
-men	2026-12-28	285	traduction machine, à remplacer par un humain
-mic	2026-12-28	285	traduction machine, à remplacer par un humain
-mix	2026-12-28	285	traduction machine, à remplacer par un humain
-nv	2026-12-28	285	traduction machine, à remplacer par un humain
-ojb	2026-12-28	285	traduction machine, à remplacer par un humain
-oto	2026-12-28	285	traduction machine, à remplacer par un humain
-sas	2026-12-28	285	traduction machine, à remplacer par un humain
-ses	2026-12-28	285	traduction machine, à remplacer par un humain
-sms	2026-12-28	285	traduction machine, à remplacer par un humain
-srr	2026-12-28	285	traduction machine, à remplacer par un humain
-tar	2026-12-28	285	traduction machine, à remplacer par un humain
-tca	2026-12-28	285	traduction machine, à remplacer par un humain
-ter	2026-12-28	285	traduction machine, à remplacer par un humain
-thv	2026-12-28	285	traduction machine, à remplacer par un humain
-ttq	2026-12-28	285	traduction machine, à remplacer par un humain
-txu	2026-12-28	285	traduction machine, à remplacer par un humain
-xav	2026-12-28	285	traduction machine, à remplacer par un humain
+# LES 53 LOCALES TRADUITES À LA MACHINE — livrées le 2026-12-28.
+#
+# C'EST LA LISTE À OUVRIR quand on demande « les traductions automatiques ».
+# Elles sont EN LIGNE et SERVENT, décision de Renaud du 2026-12-29 : on les
+# laisse telles quelles. Ce fichier n'est pas une liste de travaux à faire,
+# c'est la trace de ce qui n'a pas été relu par un humain.
+#
+# D'OÙ ELLES VIENNENT. Chacune était un MOIGNON : 5 libellés sur 285, le
+# reste tombant sur l'anglais. Aucun remplissage vérifiable n'existait —
+# ni corpus assez fourni, ni langue parente assez proche pour un secours
+# régional. La traduction machine était la seule façon de leur donner une
+# interface dans leur langue plutôt qu'en anglais.
+#
+# CE QU'IL FAUT SAVOIR AVANT DE S'EN SERVIR :
+#   - les 285 libellés sont là, donc l'interface est complète ;
+#   - aucun locuteur ne les a relus ;
+#   - une relecture humaine remplace le fichier textes/<tag>.json ET retire
+#     sa ligne d'ici. Les deux, sinon la trace ment.
+#
+# Pour les retrouver sans ce fichier : elles sont les locales du dépôt dont
+# textes/<tag>.json porte 285 libellés et dont le pack de langue a moins de
+# corpus que ce que l'induction morphologique demande.
+#
+# Colonnes : tag, langue, date de livraison, libellés, note.
+# tag	langue	date	libellés	note
+ada	Dangme	2026-12-28	285	traduction machine, à remplacer par un humain
+amu	Ñomndaa	2026-12-28	285	traduction machine, à remplacer par un humain
+atj	Atikamekw	2026-12-28	285	traduction machine, à remplacer par un humain
+bal	بلوچی	2026-12-28	285	traduction machine, à remplacer par un humain
+bsq	Ɓǎsɔ́ɔ̀	2026-12-28	285	traduction machine, à remplacer par un humain
+bug	Basa Ugi	2026-12-28	285	traduction machine, à remplacer par un humain
+car	Kari'nja	2026-12-28	285	traduction machine, à remplacer par un humain
+cav	Cavineña	2026-12-28	285	traduction machine, à remplacer par un humain
+cax	Bésɨro	2026-12-28	285	traduction machine, à remplacer par un humain
+cbs	Hantxa kuin	2026-12-28	285	traduction machine, à remplacer par un humain
+chr	ᏣᎳᎩ	2026-12-28	285	traduction machine, à remplacer par un humain
+cni	Asháninka	2026-12-28	285	traduction machine, à remplacer par un humain
+crk	ᓀᐦᐃᔭᐍᐏᐣ	2026-12-28	285	traduction machine, à remplacer par un humain
+cso	Chinanteco	2026-12-28	285	traduction machine, à remplacer par un humain
+ctu	Chʼol	2026-12-28	285	traduction machine, à remplacer par un humain
+ddn	Dendi	2026-12-28	285	traduction machine, à remplacer par un humain
+dje	Zarmaciine	2026-12-28	285	traduction machine, à remplacer par un humain
+dyo	Joola	2026-12-28	285	traduction machine, à remplacer par un humain
+dz	རྫོང་ཁ	2026-12-28	285	traduction machine, à remplacer par un humain
+emk	Maninkakan	2026-12-28	285	traduction machine, à remplacer par un humain
+emp	Emberá	2026-12-28	285	traduction machine, à remplacer par un humain
+esu	Yugtun	2026-12-28	285	traduction machine, à remplacer par un humain
+gbo	Grebo	2026-12-28	285	traduction machine, à remplacer par un humain
+gub	Zeʼeng eté	2026-12-28	285	traduction machine, à remplacer par un humain
+hch	Wixárika	2026-12-28	285	traduction machine, à remplacer par un humain
+ikt	Inuinnaqtun	2026-12-28	285	traduction machine, à remplacer par un humain
+iu	ᐃᓄᒃᑎᑐᑦ	2026-12-28	285	traduction machine, à remplacer par un humain
+jiv	Shuar	2026-12-28	285	traduction machine, à remplacer par un humain
+kpe	Kpɛlɛ	2026-12-28	285	traduction machine, à remplacer par un humain
+kss	Kisi	2026-12-28	285	traduction machine, à remplacer par un humain
+ktu	Kituba	2026-12-28	285	traduction machine, à remplacer par un humain
+kwi	Awa pit	2026-12-28	285	traduction machine, à remplacer par un humain
+mad	Basa Madhura	2026-12-28	285	traduction machine, à remplacer par un humain
+maj	Mazateco	2026-12-28	285	traduction machine, à remplacer par un humain
+mak	Basa Mangkasara	2026-12-28	285	traduction machine, à remplacer par un humain
+maz	Jñatrjo	2026-12-28	285	traduction machine, à remplacer par un humain
+men	Mɛnde	2026-12-28	285	traduction machine, à remplacer par un humain
+mic	Mi'kmawi'simk	2026-12-28	285	traduction machine, à remplacer par un humain
+mix	Tu̱ʼun sávi	2026-12-28	285	traduction machine, à remplacer par un humain
+nv	Diné bizaad	2026-12-28	285	traduction machine, à remplacer par un humain
+ojb	ᐊᓂᔑᓈᐯᒧᐎᓐ	2026-12-28	285	traduction machine, à remplacer par un humain
+oto	Hñähñu	2026-12-28	285	traduction machine, à remplacer par un humain
+sas	Basa Sasak	2026-12-28	285	traduction machine, à remplacer par un humain
+ses	Koyraboro senni	2026-12-28	285	traduction machine, à remplacer par un humain
+sms	Sääʹmǩiõll	2026-12-28	285	traduction machine, à remplacer par un humain
+srr	Seereer	2026-12-28	285	traduction machine, à remplacer par un humain
+tar	Rarámuri	2026-12-28	285	traduction machine, à remplacer par un humain
+tca	Magüta	2026-12-28	285	traduction machine, à remplacer par un humain
+ter	Terêna	2026-12-28	285	traduction machine, à remplacer par un humain
+thv	Tamahaq	2026-12-28	285	traduction machine, à remplacer par un humain
+ttq	Tamajeq	2026-12-28	285	traduction machine, à remplacer par un humain
+txu	Mẽbêngôkre	2026-12-28	285	traduction machine, à remplacer par un humain
+xav	A'uwẽ	2026-12-28	285	traduction machine, à remplacer par un humain
